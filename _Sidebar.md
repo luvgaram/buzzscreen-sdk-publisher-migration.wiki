@@ -1,4 +1,4 @@
-* [Introduction](https://github.com/luvgaram/buzzscreen-sdk-publisher-migration/wiki/Introduction)
+* [Introduction](https://github.com/luvgaram/buzzscreen-sdk-publisher-migration/wiki)
 * [Full Migration](https://github.com/luvgaram/buzzscreen-sdk-publisher-migration/wiki/FULL-MIGRATION)
     * [M app](https://github.com/luvgaram/buzzscreen-sdk-publisher-migration/wiki/FULL-MIGRATION-M)
     * [L app](https://github.com/luvgaram/buzzscreen-sdk-publisher-migration/wiki/FULL-MIGRATION-L)
