@@ -8,5 +8,5 @@
     > 샘플앱의 동작을 위해서는 샘플앱내의 `my_app_key`(`build.gradle`, `BuzzScreen.init` 확인), `AndroidManifest.xml`의 `<app_license>`와 `<plist>`를 발급받은 값으로 교체해주세요. 
 - M앱과 L앱 각각 마이그레이션을 위한 추가 연동작업은 다음 링크들을 통해 확인할 수 있습니다. 
 
-#### [M앱 마이그레이션 구현](FULL-MIGRATION-M.md)
-#### [L앱 마이그레이션 구현](FULL-MIGRATION-L.md)
+#### [M앱 마이그레이션 구현](https://github.com/luvgaram/buzzscreen-sdk-publisher-migration/wiki/FULL-MIGRATION-M)
+#### [L앱 마이그레이션 구현](https://github.com/luvgaram/buzzscreen-sdk-publisher-migration/wiki/FULL-MIGRATION-L)
