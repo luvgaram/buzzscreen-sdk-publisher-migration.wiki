@@ -1,4 +1,4 @@
-* [Introduction](https://github.com/Buzzvil/buzzscreen-sdk-publisher-migration/blob/master/README.md)
+* [Introduction](https://github.com/luvgaram/buzzscreen-sdk-publisher-migration/wiki/Introduction)
 * [Full Migration](https://github.com/Buzzvil/buzzscreen-sdk-publisher-migration/blob/master/FULL-MIGRATION.md)
     * [M app](https://github.com/Buzzvil/buzzscreen-sdk-publisher-migration/blob/master/FULL-MIGRATION-M.md)
     * [L app](https://github.com/Buzzvil/buzzscreen-sdk-publisher-migration/blob/master/FULL-MIGRATION-L.md)
