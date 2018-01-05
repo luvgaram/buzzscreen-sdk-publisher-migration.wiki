@@ -5,9 +5,9 @@
 - 이 유틸리티를 사용하면 M앱과 L앱은 서로를 통신의 엔드포인트로 등록을 하며, [protectionLevel="signature" 인 커스텀 퍼미션](https://developer.android.com/guide/topics/manifest/permission-element.html#plevel)을 사용하여 보안상 안전한 통신이 가능합니다.
 - 총 3종류의 상황에 적합한 유틸리티를 제공합니다.
 
-    - 공유되는 데이터 저장소가 필요한 경우 : [DataStorage](COMMUNICATION-UTILS.md#datastorage)
-    - 단방향 이벤트 전달이 필요한 경우 : [EventHandler](COMMUNICATION-UTILS.md#eventhandler)
-    - 완전한 서버-클라이언트 구조가 필요한 경우 : [RequestHandler](COMMUNICATION-UTILS.md#requesthandler)
+    - 공유되는 데이터 저장소가 필요한 경우 : [DataStorage](COMMUNICATION-UTILS#datastorage)
+    - 단방향 이벤트 전달이 필요한 경우 : [EventHandler](COMMUNICATION-UTILS#eventhandler)
+    - 완전한 서버-클라이언트 구조가 필요한 경우 : [RequestHandler](COMMUNICATION-UTILS#requesthandler)
 
 ## DataStorage
 
