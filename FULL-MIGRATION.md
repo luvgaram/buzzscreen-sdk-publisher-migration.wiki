@@ -5,8 +5,8 @@
     2) 기존 M앱에서 연동한 버즈스크린을 동일하게 L앱에 연동
     > 마이그레이션 SDK는 M앱에서 L앱으로의 자연스러운(최소한의 유저 액션) 잠금화면 전환 작업만을 포함
 - 마이그레이션 가이드의 모든 작업은 `sample_main` 및 `sample_lock` 에서 확인할 수 있습니다.
-    > 샘플앱의 동작을 위해서는 샘플앱내의 `my_app_key`(`build.gradle`, `BuzzScreen.init` 확인), `AndroidManifest.xml`의 `<app_license>`와 `<plist>`를 발급받은 값으로 교체해주세요. 
-- M앱과 L앱 각각 마이그레이션을 위한 추가 연동작업은 다음 링크들을 통해 확인할 수 있습니다. 
+    > 샘플앱의 동작을 위해서는 샘플앱내의 `my_app_key`(`build.gradle`, `BuzzScreen.init` 확인), `AndroidManifest.xml`의 `<app_license>`와 `<plist>`를 발급받은 값으로 교체해주세요.
+- M앱과 L앱 각각 마이그레이션을 위한 추가 연동작업은 다음 링크들을 통해 확인할 수 있습니다.
 
-#### [M앱 마이그레이션 구현](https://github.com/luvgaram/buzzscreen-sdk-publisher-migration/wiki/FULL-MIGRATION-M)
-#### [L앱 마이그레이션 구현](https://github.com/luvgaram/buzzscreen-sdk-publisher-migration/wiki/FULL-MIGRATION-L)
+#### [M앱 마이그레이션 구현](FULL-MIGRATION-M)
+#### [L앱 마이그레이션 구현](FULL-MIGRATION-L)

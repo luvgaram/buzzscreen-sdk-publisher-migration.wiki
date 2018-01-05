@@ -33,7 +33,7 @@ android {
 
 ```groovy
 dependencies {
-    compile 'com.buzzvil.buzzscreen.ext:migration-from:0.9.2'
+    compile 'com.buzzvil.buzzscreen.ext:migration-from:0.9.3'
 }
 ```
 
@@ -56,7 +56,7 @@ dependencies {
         - `Bundle onMigrationStarted()` : 마이그레이션 시작 시 호출됩니다. 리턴 값을 통해 M앱에서 L앱으로의 정보 전달이 가능합니다. M앱의 유저 인증 정보를 전달하여 L앱에서 추가적인 유저 액션 없이 자동 로그인을 구현할 수 있습니다.
         - `void onMigrationCompleted()` : 마이그레이션 완료 시 호출됩니다. 이 호출과 함께 M앱에서 버즈스크린이 자동으로 off 됩니다. 만약 on/off 정보를 기록하고 있다면 여기서 off 상태로 변경바랍니다.
 
-    > 위 리스너 호출 흐름은 [정상 마이그레이션 흐름](FULL-MIGRATION-L.md#정상-마이그레이션-흐름) 을 참고
+    > 위 리스너 호출 흐름은 [정상 마이그레이션 흐름](FULL-MIGRATION-L#정상-마이그레이션-흐름) 을 참고
 
 **사용 예시**
 
@@ -104,4 +104,4 @@ public class App extends Application {
 
 ```
 
-### [L앱 마이그레이션 구현하러 가기](https://github.com/luvgaram/buzzscreen-sdk-publisher-migration/wiki/FULL-MIGRATION-L)
+### [L앱 마이그레이션 구현하러 가기](FULL-MIGRATION-L)
