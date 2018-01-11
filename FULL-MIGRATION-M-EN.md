@@ -56,7 +56,7 @@ dependencies {
         - `Bundle onMigrationStarted()` : This method is called once migration starts. Return value can be used to send user data to L App, such as user authentication information which can be used for automatic login on L app.
         - `void onMigrationCompleted()` : This method is called when migration is completed. Upon this method call, Buzzscreen on M App will be turned off by the SDK. In case you track the lockscreen on/off status separately, it has to be changed to off here.
 
-    > Refer to [Migration Flow](MIGRATION-L-EN.md#Normal-Migration-Flow) for onMigrationListner process.
+    > Refer to [Migration Flow](MIGRATION-L-EN#Normal-Migration-Flow) for onMigrationListner process.
 
 **Example**
 
@@ -104,4 +104,4 @@ public class App extends Application {
 
 ```
 
-### [L app migration guide](FULL-MIGRATION-L-EN.md)
+### [L app migration guide](FULL-MIGRATION-L-EN)

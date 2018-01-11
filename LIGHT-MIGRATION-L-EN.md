@@ -3,7 +3,7 @@
 Reference : **`sample_lock_light`**
 
 - L app is capable of activating a lockscreen using user information and usage agreement gathered from M app. Users who have been using M app lockscreen are considered to have already agreed with using the lockscreen.
-    > When required information are missing, users will be notififed to activate the lockscreen on [lockscreen activation page](LIGHT-MIGRATION-M-EN.md#3-Lockscreen-Opt-in-page-modification). Deep-linking to **M app Lockscreen Activation Page** would help implement a user-friendly experience.
+    > When required information are missing, users will be notififed to activate the lockscreen on [lockscreen activation page](LIGHT-MIGRATION-M-EN#3-Lockscreen-Opt-in-page-modification). Deep-linking to **M app Lockscreen Activation Page** would help implement a user-friendly experience.
 - L app lockscreen will be automatically deactivated when either `MigrationHost.requestDeactivation()` is called on M app at logout or M app is removed.
 - User profile setting flow inside the L app is not required for L app Lockscreen integration.
     > User info transferred from M app via the migration SDK is automatically used.
@@ -127,7 +127,7 @@ To get data transferred from M app, `MigrationClient` provides the following fun
             - `NOT_ENOUGH_USER_INFO` : This is returned when user information are not enough for BuzzScreen activation. Users should be redirectd to lockscreen activation page on M app.
             - `UNKNOWN_ERROR` : Wrong integration or temporary error. In case of temporary error, lead to retry.
 
-    - When lockscreen is activated via `onAvailable` at `checkAvailability`, please refer to [L App Lockscreen Activation process](LIGHT-MIGRATION-M-EN.md#L-app-lockscreen-activation-process)
+    - When lockscreen is activated via `onAvailable` at `checkAvailability`, please refer to [L App Lockscreen Activation process](LIGHT-MIGRATION-M-EN#L-app-lockscreen-activation-process)
     - Refer the following image for handling `onError`
 
 #### checkAvailability Error Flow
@@ -202,10 +202,10 @@ public class MainActivity extends AppCompatActivity {
 
 1. Modify `build.gradle` : Replace `my_app_key` with the app key given for BuzzScreen integration process and `applicationId` to new lockscreen app package name.
 2. Modify `AndroidManifest.xml` : Replace `<app_license>` and `<plist>` with newly published value respectively.
-3. Setting M app lockscreen activation page deep link : Set `DEEP_LINK_ONBOARDING` in file `App.java` as M app [lockscreen activation page](LIGHT-MIGRATION-M-EN.md#3-Lockscreen-Opt-in-page-modification) deep link.
+3. Setting M app lockscreen activation page deep link : Set `DEEP_LINK_ONBOARDING` in file `App.java` as M app [lockscreen activation page](LIGHT-MIGRATION-M-EN#3-Lockscreen-Opt-in-page-modification) deep link.
 
 ##### Design Change
 - Icon : change `ic_launcher.png`
 - Color : change the main color via modifying `res/colors.xml`
 - Logo : change the logo on tool bar at `activity_main.xml`
-- [Customizing Lockscreen Notification](https://github.com/Buzzvil/buzzscreen-sdk-publisher/blob/master/docs/LOCKSCREEN-SERVICE-NOTIFICATION.md)
+- [Customizing Lockscreen Notification](https://github.com/Buzzvil/buzzscreen-sdk-publisher/blob/master/docs/LOCKSCREEN-SERVICE-NOTIFICATION)

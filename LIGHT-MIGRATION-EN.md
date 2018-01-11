@@ -7,5 +7,5 @@
 	> In order to properly build sample apps, replace `my_app_key` in the sample app code(in both `build.gradle` and `BuzzScreen.init`), `<app_license>` and `<plist>` values in `AndroidManifest.xml` to originally published values.
 - Additional migration tasks for M app and L app can be found in the following links respectively.
 
-#### [M app Migration Implementation](LIGHT-MIGRATION-M-EN.md)
-#### [L app Migration Implementation](LIGHT-MIGRATION-L-EN.md)
+#### [M app Migration Implementation](LIGHT-MIGRATION-M-EN)
+#### [L app Migration Implementation](LIGHT-MIGRATION-L-EN)

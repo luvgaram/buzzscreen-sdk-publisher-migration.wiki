@@ -8,5 +8,5 @@
     > Please change `my_app_key` (in `build.gradle`, `BuzzScreen.init`), `<app_license>` and `<plist>` in `AndroidManifest.xml` of the sample app to the values provided by your account manager.
 - M app and L app both require the following items to complete the migration implementation.
 
-#### [M App Migration Implementation](FULL-MIGRATION-M-EN.md)
-#### [L App Migration Implementation](FULL-MIGRATION-L-EN.md)
+#### [M App Migration Implementation](FULL-MIGRATION-M-EN)
+#### [L App Migration Implementation](FULL-MIGRATION-L-EN)

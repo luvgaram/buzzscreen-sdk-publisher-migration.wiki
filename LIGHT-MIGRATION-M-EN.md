@@ -3,7 +3,7 @@
 Reference : **`sample_main_light`**
 
 - M app provides necessary data required to activate lockscreen in L app.
-    > If M app is unable to provide the data, lockscreen cannot be activated in L app. In this case, users should be directed to a lockscreen activation page on M app. This process is done through [New Activation Function](LIGHT-MIGRATION-M-EN.md#3-Lockscreen-Opt-in-page-modification), which is provided in the Migration SDK.
+    > If M app is unable to provide the data, lockscreen cannot be activated in L app. In this case, users should be directed to a lockscreen activation page on M app. This process is done through [New Activation Function](LIGHT-MIGRATION-M-EN#3-Lockscreen-Opt-in-page-modification), which is provided in the Migration SDK.
 - Everytime L app is launched, it checks the status of M app and determines if lockscreen can be activated on L app.
     > When M app is removed, lockscreen from L app is automatically deactivated.
 
@@ -128,4 +128,4 @@ Remove both `BuzzScreen.getInstance().activate()` and `BuzzScreen.getInstance().
         - `link` : custom link
     
 
-### [L app Migration Implementation](LIGHT-MIGRATION-L-EN.md)
+### [L app Migration Implementation](LIGHT-MIGRATION-L-EN)
