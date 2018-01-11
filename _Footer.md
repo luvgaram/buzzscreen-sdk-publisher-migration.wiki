@@ -1,1 +1,1 @@
-전체 코드는 [GitHub](https://github.com/Buzzvil/buzzscreen-sdk-publisher)에서 확인할 수 있습니다.
+Please check out [GitHub](https://github.com/Buzzvil/buzzscreen-sdk-publisher).
