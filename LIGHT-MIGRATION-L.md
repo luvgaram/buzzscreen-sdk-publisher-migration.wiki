@@ -31,12 +31,12 @@ L앱을 위한 마이그레이션 라이브러리뿐만 아니라 버즈스크�
 
 ```groovy
 dependencies {
-
+    
     // M앱과 동일한 버즈스크린 연동
     compile 'com.buzzvil:buzzscreen:1.+'
-
+    
     // L앱을 위한 마이그레이션 라이브러리. migration-host 와 버전이 반드시 일치해야 합니다.
-    compile 'com.buzzvil.buzzscreen.ext:migration-client:0.9.3'
+    compile 'com.buzzvil.buzzscreen.ext:migration-client:0.9.5'
 }
 ```
 
@@ -67,15 +67,15 @@ dependencies {
 - `MigrationClient.init(Context context, String mainPackageName)`
 
     마이그레이션을 위한 L앱의 초기화 코드
-
+    
     **Parameters**
     - `context` : Application context 를 `this` 로 전달
     - `mainPackageName` : M앱의 패키지명
-
+    
 - `MigrationClient.setOnDeactivatedByMainAppListener(OnDeactivatedByMainAppListener listener)`
 
-    M앱에서 `MigrationHost.requestDeactivation()`를 호출하거나 M앱을 삭제하여 L앱에서의 잠금화면이 비활성화되는 경우 호출되는 리스너를 등록합니다.
-
+    M앱에서 `MigrationHost.requestDeactivation()`를 호출하거나 M앱을 삭제하여 L앱에서의 잠금화면이 비활성화되는 경우 호출되는 리스너를 등록합니다. 
+    
     **Parameters**
     - `OnDeactivatedByMainAppListener`
         - `onDeactivated` : L앱의 잠금화면이 비활성화 될 때 호출됨
@@ -94,7 +94,7 @@ public class App extends Application {
         // 마이그레이션을 위한 코드
         // M앱의 패키지명이 com.buzzvil.buzzscreen.sample_main_light 인 경우 사용 예시
         MigrationClient.init(this, "com.buzzvil.buzzscreen.sample_main_light");
-
+        
         // M앱에 의해 L앱에서의 잠금화면이 비활성화되는 경우 호출되는 리스너를 등록 예시
         MigrationClient.setOnDeactivatedByMainAppListener(new MigrationClient.OnDeactivatedByMainAppListener() {
             @Override
@@ -119,7 +119,7 @@ M앱의 정보를 가져오기 위해 `MigrationClient`에서 다음 함수를 �
 
     비동기로 M앱에서 버즈스크린 활성화에 필요한 정보들을 가져오고, M앱의 상태에 따라 자동으로 잠금화면을 활성화합니다. L앱 진입화면의 `onResume` 에서 호출하여 L앱 진입시 항상 수행되도록 합니다.
     > 자동으로 잠금화면 활성화 되는 조건 : M앱에서 잠금화면을 사용중이거나 `MigrationHost.requestActivationWithLaunch()`를 호출하여 L앱을 실행한 경우.
-
+    
     **Parameters**
     - `OnCheckAvailabilityListener`
         - `onAvailable(boolean autoActivated)` : 버즈스크린을 활성화 할 수 있는 경우 호출됩니다.
@@ -136,18 +136,18 @@ M앱의 정보를 가져오기 위해 `MigrationClient`에서 다음 함수를 �
 #### checkAvailability Error Flow
 ![Light Error Flow](light_error_flow.jpg)
 
-
+            
 **사용 예시**
 ```java
 public class MainActivity extends AppCompatActivity {
 
     private MigrationClient migrationClient = new MigrationClient();
-
+    
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
-
+        
         // 기존 버즈스크린 연동
         BuzzScreen.getInstance().launch();
     }
@@ -161,7 +161,7 @@ public class MainActivity extends AppCompatActivity {
                 if (autoActivated) {
                     showAutoActivatedDialog();
                 }
-                // 잠금화면을 on/off 할 수 있는 레이아웃 구성
+                // 잠금화면을 on/off 할 수 있는 레이아웃 구성 
                 showSwitchLayout();
             }
 
@@ -186,7 +186,7 @@ public class MainActivity extends AppCompatActivity {
             }
         });
     }
-
+    
     @Override
     public void onPause() {
         super.onPause();
@@ -205,7 +205,7 @@ public class MainActivity extends AppCompatActivity {
 
 1. `build.gradle` 변경 : `my_app_key`는 기존에 발급받았던 버즈스크린 앱키로 변경하고, `applicationId` 는 새롭게 만드는 잠금화면 앱의 패키지명으로 변경합니다.
 2. `AndroidManifest.xml` 변경 : `<app_license>`, `<plist>` 를 새롭게 발급받은 값으로 변경합니다.
-3. M앱 잠금화면 활성화 페이지 딥링크 설정 : `App.java` 파일 내의 `DEEP_LINK_ONBOARDING` 를 M앱 [잠금화면 활성화 화면](LIGHT-MIGRATION-M#3-잠금화면-활성화-화면-변경) 딥링크로 설정합니다.
+3. M앱 잠금화면 활성화 페이지 딥링크 설정 : `App.java` 파일 내의 `DEEP_LINK_ONBOARDING` 를 M앱 [잠금화면 활성화 화면](LIGHT-MIGRATION-M#3-잠금화면-활성화-화면-변경) 딥링크로 설정합니다. 
 
 ##### 간단한 디자인 변경
 - 아이콘 : `ic_launcher.png` 변경
