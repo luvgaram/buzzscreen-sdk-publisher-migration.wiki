@@ -40,7 +40,7 @@ android {
 
 ```groovy
 dependencies {
-   compile 'com.buzzvil.buzzscreen.ext:migration-to:0.9.5'
+   compile 'com.buzzvil.buzzscreen.ext:migration-to:0.9.6'
 }
 ```
 
@@ -201,3 +201,4 @@ public class IntroActivity extends AppCompatActivity {
 
 ```
 위 코드의 상세 구현은 `sample_lock`의 `IntroActivity`에서 확인할 수 있습니다.      
+        

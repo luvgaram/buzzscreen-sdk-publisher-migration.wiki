@@ -1,1 +1,1 @@
-Please check out [GitHub](https://github.com/Buzzvil/buzzscreen-sdk-publisher).
+Please check out our [GitHub](https://github.com/Buzzvil/buzzscreen-sdk-publisher).
